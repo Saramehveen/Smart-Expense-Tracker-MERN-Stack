@@ -39,3 +39,8 @@ npm start
 cd server
 npm install
 npm start
+```
+---
+## ✨ Author
+**Sara Mehveen**  
+GitHub: https://github.com/Saramehveen
